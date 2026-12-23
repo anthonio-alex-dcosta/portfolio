@@ -696,6 +696,10 @@ main { display: block; }
 .card-cell--wide .card__body { align-content: center; gap: 8px; padding: clamp(20px, 3vw, 44px); }
 .card-cell--wide .card__name { font-size: clamp(1.5rem, 1.1rem + 1vw, 2rem); }
 .card-cell--wide .card__desc { max-width: 46ch; }
+/* The same card mirrored, so two wide cards in a row alternate sides */
+.card-cell--flip .card { flex-direction: row-reverse; }
+.card__live { display: inline-flex; align-items: center; gap: 5px; margin-left: 8px; padding: 2px 8px 2px 7px; border-radius: 999px; background: var(--fill); color: var(--ink); font-size: 0.75rem; font-weight: 600; vertical-align: 1px; }
+.card__live::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #2fbf63; box-shadow: 0 0 0 3px rgba(47, 191, 99, 0.18); }
 
 /* ==========================================================================
    Research — a paper
@@ -940,12 +944,16 @@ main { display: block; }
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .card-cell--feature { grid-row: auto; }
   .card-cell--feature .card__media { aspect-ratio: 16 / 9; flex: none; min-height: 0; }
-  /* Two columns: the wide card becomes an ordinary one, so seven fill evenly */
+  /* Two columns: the SSI wide card becomes an ordinary one */
   .card-cell--wide { grid-column: auto; }
   .card-cell--wide .card { flex-direction: column; }
   .card-cell--wide .card__media { flex: none; aspect-ratio: 4 / 3; }
   .card-cell--wide .card__body { padding: 16px 14px 14px; gap: 6px; }
   .card-cell--wide .card__name { font-size: 1.3125rem; }
+  /* …except Sentinel, which keeps the full row so the other seven pair up */
+  .card-cell--flip { grid-column: 1 / -1; }
+  .card-cell--flip .card { flex-direction: column; }
+  .card-cell--flip .card__media { aspect-ratio: 16 / 9; }
   .contact__card { grid-template-columns: 1fr; }
 }
 
