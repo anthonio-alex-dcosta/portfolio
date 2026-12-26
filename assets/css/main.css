@@ -496,8 +496,6 @@ main { position: relative; }
 .footer__row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 22px 0; opacity: 0.7; }
 .footer__row a { text-decoration: none; }
 .footer__row a:hover { color: var(--accent); }
-.footer__credits { font-size: 0.6875rem; line-height: 1.6; opacity: 0.45; max-width: 120ch; }
-.footer__credits a { color: inherit; }
 
 /* -------------------------------------------------------------- Toast */
 .toast {

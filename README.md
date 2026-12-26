@@ -89,7 +89,7 @@ Visually it borrows from Apple's **liquid-glass** language, with frosted translu
 | ✏️ | **Hand-authored Lottie icons**, generated in code by `tools/build-lottie.mjs` and recoloured per theme in CSS |
 | 📱 | **Phone layout** with an iOS-style bottom tab bar and a centred orbit hero |
 | ♿ | **`prefers-reduced-motion`** respected, so animation backs off for people who ask for less |
-| 📸 | **Credited photography.** Every project image is openly licensed and listed in `credits.json` |
+| 📸 | **Custom project art.** Every project image is an original 3D render in the site's paper, ink and vermilion palette |
 | 📂 | **Opens from `file://`.** Lottie data ships as JS, so the site works even without a server |
 
 ---
@@ -118,7 +118,7 @@ portfolio/
 │   ├── css/main.css           design tokens, glass surfaces, themes, responsive layout
 │   ├── js/main.js             scroll motion, theme toggle, nav, Lottie wiring
 │   ├── lottie/                generated icon animations
-│   ├── img/projects/          project photography + credits.json
+│   ├── img/projects/          project artwork (3D renders)
 │   └── vendor/                GSAP, ScrollTrigger, Lenis, lottie_light (pinned, self-hosted)
 ├── tools/build-lottie.mjs     generates the Lottie icons from code
 └── .nojekyll                  serve files as-is on GitHub Pages
